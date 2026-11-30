@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/domovenok"><img src="banner.png" width="100%" alt="domovenok — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/domovenok@main/repo-muse.svg" width="100%" alt="Муза domovenok: мастерская ШАГАЛ · ПОЛЁТ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 142 | 31 | 62 | 2026-11-28 | 1 |
+| 147 | 34 | 76 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# domovenok
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/domovenok"><img src="banner.png" width="100%" alt="domovenok — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # domovenok
 
